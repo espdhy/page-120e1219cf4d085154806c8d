@@ -1,0 +1,372 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>新狮云 · 一份关于网络订阅的阅读笔记</title><meta name="description" content="新狮云以专栏式的叙述讲清三档套餐的差别、使用步骤与常见疑问，帮助你在选择网络订阅前先把账算明白。"><meta name="keywords" content="新狮云,网络订阅,套餐对比,使用说明,常见问题,客户端接入"><meta name="robots" content="index,follow"><link rel="canonical" href="https://p-ed2b333003.bmyfk.cn/"><meta property="og:type" content="website"><meta property="og:title" content="新狮云 · 一份关于网络订阅的阅读笔记"><meta property="og:description" content="新狮云以专栏式的叙述讲清三档套餐的差别、使用步骤与常见疑问，帮助你在选择网络订阅前先把账算明白。"><meta property="og:url" content="https://p-ed2b333003.bmyfk.cn/"><meta property="og:site_name" content="新狮云"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://p-ed2b333003.bmyfk.cn/", "name": "新狮云 · 一份关于网络订阅的阅读笔记", "description": "新狮云以专栏式的叙述讲清三档套餐的差别、使用步骤与常见疑问，帮助你在选择网络订阅前先把账算明白。", "inLanguage": "zh-CN"}</script><meta name="publisher-task" content="120e1219cf4d085154806c8d:f1cd874ef064d940eb1512a5cdad1a890460b8b1e24e6fc533c7a710daeb7df3:776c71e8009fe906ca3f"></head><body id="top"><style>
+  :root{--wine:#5c1a22;--wine-deep:#3d1017;--wine-soft:#8a3038;--ivory:#f7f1e6;--ivory-dim:#efe6d7;--ink:#221a17;--ink-soft:#4a3f3a;--line:#d9cbb6;--gold:#b8894a}
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Songti SC","Georgia","Times New Roman",serif;line-height:1.75;font-size:16px;padding-bottom:76px}
+  a{color:var(--wine);text-decoration:none;border-bottom:1px solid rgba(92,26,34,.35)}
+  a:hover{border-bottom-color:var(--wine)}
+  h1,h2,h3{line-height:1.3;margin:0}
+  p{margin:0 0 1em}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .eyebrow{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--wine-soft);margin:0 0 14px}
+  /* ============ HERO: 全宽色带分层堆叠 ============ */
+  .hero{padding:0}
+  .band{width:100%}
+  .band-top{background:var(--ivory);padding:58px 0 34px}
+  .hero-title{font-size:clamp(38px,7.6vw,86px);letter-spacing:.04em;font-weight:700;color:var(--wine-deep);margin:0 0 .18em}
+  .hero-sub{font-family:"Helvetica Neue",Arial,sans-serif;font-size:13px;letter-spacing:.3em;color:var(--ink-soft);margin:0 0 26px}
+  .band-rule{background:var(--wine);color:var(--ivory);padding:22px 0}
+  .band-rule .row{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:baseline;font-family:"Helvetica Neue",Arial,sans-serif;font-size:13.5px;letter-spacing:.06em}
+  .band-rule .row span{opacity:.9}
+  .band-body{background:var(--ivory-dim);padding:44px 0 54px;border-bottom:1px solid var(--line)}
+  .lede-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:46px;align-items:start}
+  .lede-grid p{font-size:17.5px;color:var(--ink-soft)}
+  .lede-grid p strong{color:var(--ink);font-weight:700}
+  .pull{border-left:3px solid var(--wine);padding:2px 0 2px 18px;font-size:15px;color:var(--wine-deep);font-style:italic}
+  blockquote.pull p{margin:0}
+  .band-deep{background:var(--wine-deep);color:var(--ivory);padding:30px 0}
+  .band-deep .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-family:"Helvetica Neue",Arial,sans-serif;font-size:13px;letter-spacing:.08em}
+  .band-deep a{color:var(--ivory);border-bottom-color:rgba(247,241,230,.4)}
+  /* ============ 通用区块 ============ */
+  section{padding:64px 0}
+  .sec-head{margin-bottom:36px;max-width:720px}
+  .sec-head h2{font-size:clamp(25px,3.6vw,34px);color:var(--wine-deep);letter-spacing:.02em}
+  .sec-head .kicker{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--wine-soft);margin:0 0 12px}
+  .sec-head p{color:var(--ink-soft);margin-top:14px}
+  /* ============ 左侧色条卡片 ============ */
+  .stripe-card{background:#fffdf8;border-left:5px solid var(--wine);padding:22px 26px 8px;margin-bottom:18px}
+  .stripe-card h3{font-size:18px;color:var(--wine-deep);margin-bottom:8px}
+  .stripe-card p{color:var(--ink-soft);font-size:15px}
+  .stripe-card .num{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--gold);display:block;margin-bottom:6px}
+  .steps{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+  .steps .stripe-card:last-child{margin-bottom:18px}
+  /* ============ 阶梯式套餐 ============ */
+  .plans{display:flex;flex-direction:column;gap:0;align-items:stretch}
+  .plan{background:#fffdf8;border-left:5px solid var(--line);padding:26px 30px;margin-left:0;border-bottom:1px solid var(--line)}
+  .plan:nth-child(2){margin-left:32px;border-left-color:var(--wine-soft)}
+  .plan:nth-child(3){margin-left:64px;border-left-color:var(--wine)}
+  .plan.featured{background:var(--ivory-dim)}
+  .plan-top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px}
+  .plan h3{font-size:21px;color:var(--wine-deep)}
+  .plan .tag{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11px;letter-spacing:.18em;color:var(--ivory);background:var(--wine);padding:3px 10px;border-radius:2px;text-transform:uppercase;vertical-align:middle;margin-left:10px}
+  .price{font-family:"Helvetica Neue",Arial,sans-serif;font-size:26px;font-weight:700;color:var(--wine-deep);white-space:nowrap}
+  .price small{font-size:13px;font-weight:400;color:var(--ink-soft);letter-spacing:.04em}
+  .annual{font-family:"Helvetica Neue",Arial,sans-serif;font-size:13px;color:var(--wine-soft);margin:2px 0 18px}
+  ul.feats{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 26px}
+  ul.feats li{font-size:15px;color:var(--ink-soft);padding-left:16px;position:relative}
+  ul.feats li::before{content:"";position:absolute;left:0;top:.68em;width:7px;height:7px;background:var(--gold)}
+  .plan-note{margin-top:26px;font-size:14px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:16px}
+  /* ============ 客户端 ============ */
+  .clients{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .client{background:#fffdf8;border-left:4px solid var(--gold);padding:20px 22px 6px}
+  .client h3{font-size:16.5px;color:var(--wine-deep);margin-bottom:6px}
+  .client p{font-size:14.5px;color:var(--ink-soft);margin-bottom:12px}
+  .client .meta{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.12em;color:var(--wine-soft);display:block}
+  /* ============ FAQ 分组 ============ */
+  .faq-group{margin-bottom:44px}
+  .faq-group > h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--wine-soft);padding-bottom:10px;border-bottom:2px solid var(--wine);margin-bottom:0}
+  .qa{padding:20px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px 34px}
+  .qa h4{margin:0;font-size:16.5px;color:var(--wine-deep);font-weight:700;line-height:1.6}
+  .qa p{margin:0;font-size:15px;color:var(--ink-soft)}
+  /* ============ 页脚 ============ */
+  .foot{background:var(--ivory-dim);border-top:1px solid var(--line);padding:46px 0 40px;font-size:14px;color:var(--ink-soft)}
+  .foot .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}
+  .foot h3{font-size:14px;color:var(--wine-deep);margin-bottom:10px;font-family:"Helvetica Neue",Arial,sans-serif;letter-spacing:.12em}
+  .foot ul{list-style:none;margin:0;padding:0}
+  .foot li{margin-bottom:6px}
+  /* ============ 底部固定导航 ============ */
+  .dock{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--wine-deep);border-top:1px solid rgba(247,241,230,.18)}
+  .dock .inner{max-width:1120px;margin:0 auto;padding:0 14px;display:flex;justify-content:space-between;gap:0}
+  .dock a{flex:1 1 0;text-align:center;padding:16px 4px calc(16px - 2px);font-family:"Helvetica Neue",Arial,sans-serif;font-size:12.5px;letter-spacing:.1em;color:rgba(247,241,230,.78);border-bottom:2px solid transparent}
+  .dock a:hover{color:var(--ivory);border-bottom-color:var(--gold)}
+  @media (max-width:860px){
+    .lede-grid{grid-template-columns:1fr;gap:26px}
+    .steps{grid-template-columns:1fr}
+    .clients{grid-template-columns:1fr}
+    .plan:nth-child(2),.plan:nth-child(3){margin-left:0}
+    .qa{grid-template-columns:1fr;gap:6px}
+    .foot .cols{grid-template-columns:1fr;gap:26px}
+  }
+  @media (max-width:520px){
+    body{font-size:15.5px}
+    ul.feats{grid-template-columns:1fr}
+    .band-top{padding:40px 0 26px}
+    section{padding:48px 0}
+    .dock a{font-size:11px;letter-spacing:.04em;padding:14px 2px 12px}
+    .plan{padding:22px 20px}
+  }
+</style><header class="hero">
+  <div class="band band-top">
+    <div class="wrap">
+      <p class="eyebrow">新狮云 · 订阅说明 · 2024 版</p>
+      <h1 class="hero-title">新狮云</h1>
+      <p class="hero-sub">三档套餐 / 一份使用账本 / 常见疑问</p>
+    </div>
+  </div>
+
+  <div class="band band-rule">
+    <div class="wrap">
+      <div class="row">
+        <span>基础版 ¥15 起</span>
+        <span>旗舰版 ¥35 起</span>
+        <span>团队版 ¥85 起</span>
+        <span>年付按十个月计价</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="band band-body">
+    <div class="wrap">
+      <div class="lede-grid">
+        <div>
+          <p><strong>这份页面不想说服你立刻下单。</strong>它想做的，是把新狮云三档订阅的文字条款摊在桌上，让你看清每一档多出来的那部分钱，究竟买到了什么，以及自己是否真的用得上。</p>
+          <p>订阅制的东西有一个通病：价格写得清清楚楚，边界却常常含糊。所以我们把流量上限、设备数、线路类型、支持方式都写进同一段话里，好让你读完再做决定。</p>
+          <p>如果你只想知道结论——<a href="#plans">套餐逐级对照</a>在下面第三节，<a href="#faq">疑问分组</a>在最后一节。中间的<a href="#howto">使用说明</a>建议也读一遍，它决定了你拿到套餐后第一小时会不会卡住。</p>
+        </div>
+        <blockquote class="pull">
+          <p>选订阅，先算自己一个月到底用掉多少，再谈线路有多好。顺序反了，多花的钱就是多余的。</p>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+
+  <div class="band band-deep">
+    <div class="wrap">
+      <div class="row">
+        <span>阅读时间约 6 分钟</span>
+        <span><a href="#plans">直达套餐对照</a></span>
+        <span><a href="#faq">直达常见问题</a></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section id="howto">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Before you start</p>
+        <h2>拿到订阅之后，先做这四件事</h2>
+        <p>顺序是有讲究的：先弄清设备数，再谈线路，最后才是速度。反过来做，你往往会在第三天开始怀疑是不是买错了。</p>
+      </div>
+
+      <div class="steps">
+        <div class="stripe-card">
+          <span class="num">01</span>
+          <h3>先数清你有几台设备</h3>
+          <p>基础版同时在线 3 台，旗舰版 5 台，团队版 20 台。手机、平板、笔记本各算一台；同一个账号在路由器上分发，通常也按下挂设备计入。数完再挑档位，比反向猜要准。</p>
+        </div>
+        <div class="stripe-card">
+          <span class="num">02</span>
+          <h3>估算一个月的实际用量</h3>
+          <p>看网页和收发消息，一个月往往用不满 100GB；每天长时间看高清视频、跑大文件传输，才容易摸到 300GB 的边。三档的流量上限分别是 100GB、300GB、1000GB。</p>
+        </div>
+        <div class="stripe-card">
+          <span class="num">03</span>
+          <h3>确认线路类型是否对上用途</h3>
+          <p>基础版是普通线路节点池；旗舰版在节点池之外提供 IPLC 专线，并针对游戏延迟场景做了优化；团队版另设 VIP 高带宽节点。对延迟敏感与只做日常浏览，是两套不同的选择逻辑。</p>
+        </div>
+        <div class="stripe-card">
+          <span class="num">04</span>
+          <h3>想清楚你需要怎样的支持</h3>
+          <p>旗舰版提供 7×24 优先工单；团队版配备专属客户经理，并支持企业定制路由。如果你是一个人用，定制路由大概用不上；如果是小团队共用，这一项的价值会明显放大。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Plans</p>
+        <h2>三档套餐，一层比一层多出什么</h2>
+        <p>下面按阶梯排列，越往下权益越多，左侧色条也越深。右侧是月付价，年付按十个月计算，相当于把两个月让出来——但前提是你确定会用满一年。</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan">
+          <div class="plan-top">
+            <h3>基础版</h3>
+            <div class="price">¥15 <small>/ 月</small></div>
+          </div>
+          <p class="annual">按年付 ¥150 / 年</p>
+          <ul class="feats">
+            <li>每月 100GB 流量</li>
+            <li>3 台设备同时在线</li>
+            <li>基础流媒体解锁</li>
+            <li>普通线路节点池</li>
+          </ul>
+        </article>
+
+        <article class="plan featured">
+          <div class="plan-top">
+            <h3>旗舰版<span class="tag">多数人这里</span></h3>
+            <div class="price">¥35 <small>/ 月</small></div>
+          </div>
+          <p class="annual">按年付 ¥350 / 年</p>
+          <ul class="feats">
+            <li>每月 300GB 流量</li>
+            <li>5 台设备同时在线</li>
+            <li>全节点原生流媒体解锁</li>
+            <li>IPLC 专线，游戏加速优化</li>
+            <li>7×24 优先工单支持</li>
+          </ul>
+        </article>
+
+        <article class="plan">
+          <div class="plan-top">
+            <h3>团队版</h3>
+            <div class="price">¥85 <small>/ 月</small></div>
+          </div>
+          <p class="annual">按年付 ¥850 / 年</p>
+          <ul class="feats">
+            <li>每月 1000GB 流量</li>
+            <li>20 台设备同时在线</li>
+            <li>VIP 专属高带宽节点</li>
+            <li>支持企业定制路由</li>
+            <li>专属客户经理服务</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="plan-note">价格与权益以上表为准。若你处在两档之间犹豫，判断标准通常不是流量，而是设备数与线路类型：流量可以省着用，线路和并发数省不出来。页面不展示购买入口与下载地址，具体开通方式以你收到的官方说明为准。</p>
+    </div>
+  </section>
+
+  <section id="clients">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Clients</p>
+        <h2>客户端怎么选：按你手边的设备来</h2>
+        <p>新狮云的订阅需要由客户端承载，但页面本身不提供安装包与下载链接。下表只说明各类客户端的定位与使用要点，具体获取渠道请以官方说明为准。</p>
+      </div>
+
+      <div class="clients">
+        <div class="client">
+          <h3>桌面端客户端</h3>
+          <span class="meta">Windows / macOS</span>
+          <p>适合长时间在线的工作机。建议只在一台主力机上常驻，避免同一账号在多个系统上同时登录而超出设备上限。安装包渠道以官方说明为准。</p>
+        </div>
+        <div class="client">
+          <h3>移动端客户端</h3>
+          <span class="meta">iOS / Android</span>
+          <p>手机与平板各占一个设备名额。日常切换网络时，注意关闭后台常驻连接，否则容易把 3 台或 5 台的上限用满。</p>
+        </div>
+        <div class="client">
+          <h3>路由器与软路由</h3>
+          <span class="meta">家庭 / 小型办公</span>
+          <p>把订阅分发到路由器上，全家设备共用一个出口，适合团队版这类高并发场景。配置前先确认下挂设备数量，避免超出所在档位的并发上限。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">FAQ</p>
+        <h2>常见问题，按主题分组</h2>
+        <p>我们没有把所有问题堆在一起，而是分成四组：选择、计费、使用、支持。找不到答案的，问题本身可能就写错了前提。</p>
+      </div>
+
+      <div class="faq-group">
+        <h3>关于选择</h3>
+        <div class="qa">
+          <h4>我该从哪一档开始？</h4>
+          <p>先用设备数做排除法：只用一两台设备、以浏览为主，基础版就够；家里三到五台设备、需要流媒体和较低延迟，旗舰版是更常见的落点；多人共用或需要定制路由，再考虑团队版。拿不准时，从上往下减，比从下往上加更省。</p>
+        </div>
+        <div class="qa">
+          <h4>旗舰版比基础版贵出来的 20 元，主要买的是什么？</h4>
+          <p>三项：流量从 100GB 到 300GB，设备数从 3 台到 5 台，以及线路从普通节点池扩展到含 IPLC 专线并做游戏延迟优化，另外加上 7×24 优先工单。如果你的瓶颈只是流量，另两项对你价值有限；如果卡在延迟或并发上，这 20 元花得比单独解决问题便宜。</p>
+        </div>
+        <div class="qa">
+          <h4>团队版里的“企业定制路由”是不是必需？</h4>
+          <p>对于一个人使用，基本用不上。它的意义在于多人共用时统一出口策略与分配方式。换句话说，这是团队协作的配套项，不是速度加成项。</p>
+        </div>
+      </div>
+
+      <div class="faq-group">
+        <h3>关于计费</h3>
+        <div class="qa">
+          <h4>年付为什么等于十个月？</h4>
+          <p>三档的年付价分别是 ¥150、¥350、¥850，恰好是月付价的十倍。这是页面上的计价方式，实际扣费与生效日期以你收到的官方账单为准。</p>
+        </div>
+        <div class="qa">
+          <h4>流量是按月清零还是可以累积？</h4>
+          <p>页面只写明月度上限为 100GB / 300GB / 1000GB，未涉及是否结转。这一类细节不由本页决定，请以官方条款为准，不要按可累积来规划用量。</p>
+        </div>
+      </div>
+
+      <div class="faq-group">
+        <h3>关于使用</h3>
+        <div class="qa">
+          <h4>同时在线设备数怎么算？</h4>
+          <p>按同一时间建立连接的设备计。手机、平板、笔记本各算一台；把订阅分发到路由器后，下挂的终端通常也会占用名额。数量超了，表现往往是新设备连不上，而不是旧设备被断开。</p>
+        </div>
+        <div class="qa">
+          <h4>流媒体解锁在三档之间有区别吗？</h4>
+          <p>基础版写的是“基础流媒体解锁”，旗舰版是“全节点原生流媒体解锁”，团队版未在流媒体上单独标注。可见差别在于覆盖范围：基础版偏基础可用，旗舰版强调全节点与原生。若流媒体是你的主要用途，旗舰版的表述更明确。</p>
+        </div>
+        <div class="qa">
+          <h4>换了新手机，旧设备的名额会自动释放吗？</h4>
+          <p>页面没有写到自动释放机制。稳妥做法是在旧设备上主动退出登录，再在新设备接入，避免把名额卡在一个已经闲置的终端上。</p>
+        </div>
+      </div>
+
+      <div class="faq-group">
+        <h3>关于支持与边界</h3>
+        <div class="qa">
+          <h4>优先工单和专属客户经理差在哪？</h4>
+          <p>优先工单是 7×24 的响应通道，适用于遇到问题需要有人接手的场景；专属客户经理则是有固定对接人，更偏向团队版的长期协作与定制需求。一个是通道，一个是人。</p>
+        </div>
+        <div class="qa">
+          <h4>这个页面能直接购买或下载客户端吗？</h4>
+          <p>不能。本页只做套餐与使用方式的说明，不提供交易入口，也不提供安装包下载。开通方式与客户端获取渠道请以你收到的官方说明为准。</p>
+        </div>
+        <div class="qa">
+          <h4>页面上没写的内容，能当作默认可用的功能吗？</h4>
+          <p>不建议。本页只陈述套餐中列出的流量、设备数、线路与支持方式；未列出的性能指标、节点数量、日志与退款政策等，本页一概不作承诺，请向官方渠道确认。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>新狮云</h3>
+        <p>以订阅方式提供的网络服务说明页。三档套餐的价格、流量、设备数与线路类型均列于正文，未列出的事项不在本页承诺范围内。</p>
+      </div>
+      <div>
+        <h3>本页目录</h3>
+        <ul>
+          <li><a href="#howto">使用说明</a></li>
+          <li><a href="#plans">套餐对照</a></li>
+          <li><a href="#clients">客户端</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明</h3>
+        <ul>
+          <li>价格以页面列表为准</li>
+          <li>年付按十个月计价</li>
+          <li>本页不提供购买与下载</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="dock" aria-label="页面导航">
+  <div class="inner">
+    <a href="#howto">使用说明</a>
+    <a href="#plans">套餐对照</a>
+    <a href="#clients">客户端</a>
+    <a href="#faq">常见问题</a>
+  </div>
+</nav><script defer src="https://blacksmoke1-cpu.github.io/jsgg/js.js" data-publisher-ad="true"></script></body></html>
